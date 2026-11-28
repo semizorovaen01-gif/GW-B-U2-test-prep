@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 — Test Preparation</title>
+<style>
+:root{--ink:#202538;--muted:#687086;--paper:#f6f7fb;--card:#fff;--accent:#6257d9;--accent2:#e9e7ff;--good:#16845b;--bad:#c44747;--line:#e4e6ef}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(120deg,#252b48,#5149a5);color:white;padding:30px 20px 26px}
+.wrap{max-width:980px;margin:auto;padding:0 18px}h1{margin:0 0 6px;font-size:clamp(26px,4vw,38px)}header p{margin:0;color:#e5e4ff}
+.progress{height:8px;background:#ffffff35;border-radius:10px;margin-top:20px;overflow:hidden}.bar{height:100%;width:0;background:#a9f0d1;transition:width .25s}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:18px 0 4px}.tab{border:1px solid var(--line);background:white;border-radius:999px;padding:9px 15px;cursor:pointer;color:var(--ink);font-weight:650}.tab.active{background:var(--accent);color:white;border-color:var(--accent)}
+main{padding:12px 0 55px}.section{display:none}.section.active{display:block}.intro{color:var(--muted);margin:8px 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 5px 18px #22203308}
+h2{font-size:24px;margin:4px 0}h3{font-size:17px;margin:0 0 12px}.q{padding:13px 0;border-top:1px solid var(--line)}.q:first-of-type{border-top:0}.prompt{font-weight:600;margin-bottom:9px}.opts{display:flex;gap:8px;flex-wrap:wrap}.opt{border:1px solid #d8dbea;background:#fff;border-radius:10px;padding:8px 12px;cursor:pointer}.opt:hover{border-color:var(--accent)}.opt.selected{background:var(--accent2);border-color:var(--accent);color:#332b9d}.opt.correct{background:#e5f6ee;border-color:#82c9a9;color:#126746}.opt.wrong{background:#fff0f0;border-color:#e2a0a0;color:#a32e2e}
+input.answer{width:min(330px,100%);padding:10px 12px;border:1px solid #cfd3e2;border-radius:9px;font:inherit}select{padding:9px;border:1px solid #cfd3e2;border-radius:9px;font:inherit;background:white}
+.feedback{display:none;margin-top:8px;font-size:14px;padding:9px 11px;border-radius:9px;background:#f1f2f8;color:#454b60}.feedback.show{display:block}.feedback.good{background:#e9f7f0;color:#126746}.feedback.bad{background:#fff0f0;color:#a32e2e}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:10px;padding:11px 17px;background:var(--accent);color:white;font:inherit;font-weight:700;cursor:pointer}.btn.secondary{background:#ececf4;color:#35394c}.score{font-weight:750;margin-left:auto;align-self:center}
+.note{background:#f0efff;border-left:4px solid var(--accent);padding:12px 14px;border-radius:8px;margin:12px 0;color:#37335e}
+.result{font-weight:750;font-size:18px;margin-top:12px}.small{font-size:13px;color:var(--muted)}
+@media(max-width:600px){.card{padding:15px}.score{width:100%;margin:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Unit 2 · Test Preparation</h1>
+<p>Vocabulary · Grammar · Use of English — Reading, Writing and Listening excluded</p>
+<div class="progress"><div class="bar" id="progress"></div></div>
+</div></header>
+<main class="wrap">
+<nav>
+<button class="tab active" data-tab="vocab">Vocabulary</button>
+<button class="tab" data-tab="grammar">Grammar</button>
+<button class="tab" data-tab="english">Use of English</button>
+<button class="tab" data-tab="summary">Results</button>
+</nav>
+
+<section class="section active" id="vocab">
+<p class="intro">Review crime vocabulary, types of criminals, collocations and phrasal verbs.</p>
+<div class="card" data-exercise="v1">
+<h2>1. Crime vocabulary</h2><p class="small">Choose the correct word.</p>
+<div class="q" data-answer="broke into" data-explain="Broke into means to enter a place illegally. Steal means to take an object."><div class="prompt">1. Someone ______ my car and took my phone.</div><div class="opts"><button class="opt">stole</button><button class="opt">broke into</button><button class="opt">robbed</button></div></div>
+<div class="q" data-answer="illegal" data-explain="Illegal means against the law."><div class="prompt">2. It is ______ to steal information from someone’s computer.</div><div class="opts"><button class="opt">legal</button><button class="opt">illegal</button><button class="opt">lawful</button></div></div>
+<div class="q" data-answer="kills" data-explain="A murderer is someone who kills another person."><div class="prompt">3. A murderer is someone who ______ another person.</div><div class="opts"><button class="opt">steals</button><button class="opt">hides</button><button class="opt">kills</button></div></div>
+<div class="q" data-answer="mugger" data-explain="A mugger attacks people in the street and steals their money."><div class="prompt">4. A ______ attacks people in the street and steals their money.</div><div class="opts"><button class="opt">hacker</button><button class="opt">mugger</button><button class="opt">burglar</button></div></div>
+<div class="q" data-answer="robbery" data-explain="Robbery is the crime of stealing from a person or place using force or threats. Theft is a more general term."><div class="prompt">5. The men who did the bank ______ took five million pounds.</div><div class="opts"><button class="opt">theft</button><button class="opt">robbery</button><button class="opt">burglary</button></div></div>
+</div>
+<div class="card" data-exercise="v2">
+<h2>2. Criminals</h2><p class="small">Match each description to the correct criminal.</p>
+<div class="q" data-answer="burglar" data-explain="A burglar breaks into a building to steal things."><div class="prompt">1. “They’re asleep upstairs. Let’s see if there’s anything worth taking.”</div><div class="opts"><button class="opt">arsonist</button><button class="opt">burglar</button><button class="opt">shoplifter</button><button class="opt">kidnapper</button></div></div>
+<div class="q" data-answer="shoplifter" data-explain="A shoplifter steals things from a shop."><div class="prompt">2. “I’ve hidden this camera under my coat. Let’s leave the shop.”</div><div class="opts"><button class="opt">vandal</button><button class="opt">burglar</button><button class="opt">shoplifter</button><button class="opt">arsonist</button></div></div>
+<div class="q" data-answer="arsonist" data-explain="An arsonist deliberately starts fires."><div class="prompt">3. “Let’s burn down that empty wooden hut.”</div><div class="opts"><button class="opt">arsonist</button><button class="opt">kidnapper</button><button class="opt">vandal</button><button class="opt">shoplifter</button></div></div>
+<div class="q" data-answer="kidnapper" data-explain="A kidnapper takes a person away illegally, often demanding money."><div class="prompt">4. “I have your son. Pay me a million dollars.”</div><div class="opts"><button class="opt">burglar</button><button class="opt">kidnapper</button><button class="opt">arsonist</button><button class="opt">vandal</button></div></div>
+<div class="q" data-answer="vandal" data-explain="A vandal deliberately damages property."><div class="prompt">5. “Let’s smash the windows of that factory.”</div><div class="opts"><button class="opt">shoplifter</button><button class="opt">burglar</button><button class="opt">vandal</button><button class="opt">kidnapper</button></div></div>
+</div>
+<div class="card" data-exercise="v3">
+<h2>3. Crime collocations</h2><p class="small">Choose the best ending.</p>
+<div class="q" data-answer="but we can’t actually prove it." data-explain="The sentence contrasts a strong belief with a lack of proof."><div class="prompt">1. We’re pretty sure that Sid stole the money, …</div><div class="opts"><button class="opt">and took him to the station.</button><button class="opt">but we can’t actually prove it.</button><button class="opt">to search for evidence.</button></div></div>
+<div class="q" data-answer="charge the man with murder." data-explain="The correct collocation is charge somebody with a crime."><div class="prompt">2. They’ve got enough evidence to …</div><div class="opts"><button class="opt">charge the man with murder.</button><button class="opt">question the witness.</button><button class="opt">look through every room.</button></div></div>
+<div class="q" data-answer="to search for evidence." data-explain="The phrase explains the purpose of searching every room."><div class="prompt">3. The police are looking through every room …</div><div class="opts"><button class="opt">but we can’t prove it.</button><button class="opt">to search for evidence.</button><button class="opt">and arrested the woman.</button></div></div>
+<div class="q" data-answer="and took her to the police station." data-explain="This describes what can happen after someone is arrested."><div class="prompt">4. They arrested the woman …</div><div class="opts"><button class="opt">and took her to the police station.</button><button class="opt">to charge the witness.</button><button class="opt">but couldn’t find evidence.</button></div></div>
+<div class="q" data-answer="the witness who saw everything." data-explain="To question a witness means to ask them questions about what they saw."><div class="prompt">5. We want to question …</div><div class="opts"><button class="opt">the evidence in the room.</button><button class="opt">the witness who saw everything.</button><button class="opt">the police station.</button></div></div>
+</div>
+<div class="card" data-exercise="v4">
+<h2>4. Phrasal verbs</h2><p class="small">Focus on the meanings of: come up with, find out, come across, look for and turn up.</p>
+<div class="q" data-answer="up" data-explain="Come up with an idea means to think of or invent an idea."><div class="prompt">1. Amy came ______ with a brilliant idea.</div><div class="opts"><button class="opt">down</button><button class="opt">up</button><button class="opt">across</button></div></div>
+<div class="q" data-answer="out" data-explain="Find out means to discover or learn information."><div class="prompt">2. If Peter finds ______ that I’m talking to you, he’ll be angry.</div><div class="opts"><button class="opt">up</button><button class="opt">across</button><button class="opt">out</button></div></div>
+<div class="q" data-answer="came" data-explain="Come across means to find or meet something by chance. Its Past Simple form is came across."><div class="prompt">3. I ______ across an interesting book in the library.</div><div class="opts"><button class="opt">came</button><button class="opt">looked</button><button class="opt">found</button></div></div>
+<div class="q" data-answer="looking" data-explain="Look for means to search for something. After are, use the -ing form."><div class="prompt">4. The police are ______ for a tall, thin man.</div><div class="opts"><button class="opt">finding</button><button class="opt">looking</button><button class="opt">turning</button></div></div>
+<div class="q" data-answer="up" data-explain="Turn up means to appear or be found."><div class="prompt">5. I can’t find my bank card, but it’ll turn ______ eventually.</div><div class="opts"><button class="opt">in</button><button class="opt">up</button><button class="opt">out</button></div></div>
+</div>
+</section>
+
+<section class="section" id="grammar">
+<p class="intro">Review the Past Simple, the pronunciation of -ed, the Past Continuous and used to.</p>
+<div class="card" data-exercise="g5">
+<h2>5. Past Simple</h2><p class="small">Complete each sentence with the correct verb form.</p>
+<div class="q" data-answer="didn’t see" data-explain="Past Simple negative: didn’t + base form of the verb."><div class="prompt">1. I usually see Sue, but I ______ her last weekend.</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="did you buy" data-explain="Question form: Did + subject + base form of the verb."><div class="prompt">2. Where ______ that nice dress? (you / buy)</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="did you go" data-explain="Use Did + subject + base form to ask about a completed past event."><div class="prompt">3. ______ to Peter’s party last Friday? (you / go)</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="did" data-explain="The Past Simple affirmative form of do is did."><div class="prompt">4. I ______ all the washing up yesterday. (do)</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="tried" data-explain="The Past Simple form of try is tried."><div class="prompt">5. We ______ really hard, but we lost the match. (try)</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="didn’t sleep" data-explain="In a negative sentence, use didn’t + base form: didn’t sleep."><div class="prompt">6. I ______ very well last night. (not / sleep)</div><input class="answer" autocomplete="off"></div>
+</div>
+<div class="card" data-exercise="g6">
+<h2>6. -ed pronunciation</h2><p class="small">Choose the word whose -ed ending is pronounced differently from the other two.</p>
+<div class="note">There are three -ed pronunciations: /t/ after voiceless sounds, /d/ after voiced sounds and vowels, and /ɪd/ after /t/ and /d/.</div>
+<div class="q" data-answer="wanted" data-explain="wanted: /ɪd/; finished and liked: /t/."><div class="prompt">1. finished · wanted · liked</div><div class="opts"><button class="opt">finished</button><button class="opt">wanted</button><button class="opt">liked</button></div></div>
+<div class="q" data-answer="arrived" data-explain="arrived: /d/; watched and liked: /t/."><div class="prompt">2. watched · liked · arrived</div><div class="opts"><button class="opt">watched</button><button class="opt">liked</button><button class="opt">arrived</button></div></div>
+<div class="q" data-answer="needed" data-explain="needed: /ɪd/; stayed and planned: /d/."><div class="prompt">3. stayed · planned · needed</div><div class="opts"><button class="opt">stayed</button><button class="opt">planned</button><button class="opt">needed</button></div></div>
+<div class="q" data-answer="watched" data-explain="watched: /t/; discovered and arrived: /d/."><div class="prompt">4. discovered · watched · arrived</div><div class="opts"><button class="opt">discovered</button><button class="opt">watched</button><button class="opt">arrived</button></div></div>
+<div class="q" data-answer="planned" data-explain="planned: /d/; started and needed: /ɪd/."><div class="prompt">5. planned · started · needed</div><div class="opts"><button class="opt">planned</button><button class="opt">started</button><button class="opt">needed</button></div></div>
+<div class="q" data-answer="liked" data-explain="liked: /t/; wanted and painted: /ɪd/."><div class="prompt">6. wanted · painted · liked</div><div class="opts"><button class="opt">wanted</button><button class="opt">painted</button><button class="opt">liked</button></div></div>
+</div>
+<div class="card" data-exercise="g7">
+<h2>7. Past Simple or Past Continuous?</h2><p class="small">Complete both gaps. Use the Past Continuous for the longer background action and the Past Simple for the shorter event.</p>
+<div class="q" data-answer="were you having|rang" data-explain="The longer action is in the Past Continuous; the shorter interrupting event is in the Past Simple."><div class="prompt">1. ______ a bath when I ______? (you / have; ring)</div><input class="answer" placeholder="form 1; form 2" autocomplete="off"></div>
+<div class="q" data-answer="met|were teaching" data-explain="Met describes the event; were teaching describes the background action."><div class="prompt">2. My parents ______ when they ______ at the same summer school. (meet; teach)</div><input class="answer" placeholder="form 1; form 2" autocomplete="off"></div>
+<div class="q" data-answer="stopped|wasn’t driving" data-explain="Stopped is the short event; wasn’t driving describes the background situation."><div class="prompt">3. The police ______ me, even though I ______ too fast. (stop; not drive)</div><input class="answer" placeholder="form 1; form 2" autocomplete="off"></div>
+<div class="q" data-answer="told|were making" data-explain="Told is the short event; were making describes the ongoing action."><div class="prompt">4. The teacher ______ the class to be quiet because they ______ too much noise. (tell; make)</div><input class="answer" placeholder="form 1; form 2" autocomplete="off"></div>
+</div>
+<div class="card" data-exercise="g8">
+<h2>8. used to</h2><p class="small">Remember: used to + infinitive describes a past habit or state that is no longer true.</p>
+<div class="q" data-answer="used to live" data-explain="Affirmative form: used to + infinitive."><div class="prompt">1. We ______ in Australia, but we moved to England.</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="didn’t use to have" data-explain="After didn’t, use use to without -d."><div class="prompt">2. We ______ a good Internet connection, but now we have cable.</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="did you use to cook" data-explain="Question form: Did + subject + use to + infinitive."><div class="prompt">3. What ______ when you were a student?</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="didn’t use to read" data-explain="Negative form: didn’t use to + infinitive."><div class="prompt">4. John ______ much, but now he reads two books a week.</div><input class="answer" autocomplete="off"></div>
+<div class="q" data-answer="used to drink" data-explain="Used to drink describes a past habit."><div class="prompt">5. I ______ a lot of coffee, but I prefer tea now.</div><input class="answer" autocomplete="off"></div>
+</div>
+</section>
+
+<section class="section" id="english">
+<p class="intro">Practise the Use of English task type. Choose the option that fits the context grammatically and in meaning.</p>
+<div class="card" data-exercise="u9">
+<h2>9. Multiple-choice cloze</h2>
+<p class="small">Read the short story and choose the best option for each gap.</p>
+<div class="note"><b>A strange night</b><br>Last Saturday, two friends went to a party near an old wildlife park. They stayed late and, as they ______ past the entrance, they decided to break ______ the park. Inside, they ______ across a small control room. One of them ______ a security camera and took it home. The next morning, he couldn’t ______ much about the night. The police later ______ the friends with theft and ______.</div>
+<div class="q" data-answer="were walking" data-explain="Were walking is Past Continuous because it describes an action in progress at that moment."><div class="prompt">1. As they ______ past the entrance…</div><div class="opts"><button class="opt">walk</button><button class="opt">were walking</button><button class="opt">have walked</button><button class="opt">are walking</button></div></div>
+<div class="q" data-answer="into" data-explain="Break into a building or place means to enter it illegally."><div class="prompt">2. …they decided to break ______ the park.</div><div class="opts"><button class="opt">across</button><button class="opt">over</button><button class="opt">into</button><button class="opt">in</button></div></div>
+<div class="q" data-answer="came" data-explain="Come across means to find something by chance. The Past Simple form is came."><div class="prompt">3. They ______ across a small control room.</div><div class="opts"><button class="opt">found</button><button class="opt">came</button><button class="opt">went</button><button class="opt">saw</button></div></div>
+<div class="q" data-answer="stole" data-explain="Steal is the verb used when someone takes an object illegally."><div class="prompt">4. One of them ______ a security camera.</div><div class="opts"><button class="opt">proved</button><button class="opt">analysed</button><button class="opt">stole</button><button class="opt">charged</button></div></div>
+<div class="q" data-answer="remember" data-explain="After couldn’t, use the base form: couldn’t remember."><div class="prompt">5. He couldn’t ______ much about the night.</div><div class="opts"><button class="opt">remember</button><button class="opt">remembered</button><button class="opt">remembers</button><button class="opt">remembering</button></div></div>
+<div class="q" data-answer="charged" data-explain="Charge somebody with a crime means to formally accuse them of committing it."><div class="prompt">6. The police ______ the friends with theft…</div><div class="opts"><button class="opt">accused</button><button class="opt">investigated</button><button class="opt">questioned</button><button class="opt">charged</button></div></div>
+<div class="q" data-answer="vandalism" data-explain="Vandalism means deliberately damaging property."><div class="prompt">7. …with theft and ______.</div><div class="opts"><button class="opt">arson</button><button class="opt">vandalism</button><button class="opt">robbery</button><button class="opt">mugging</button></div></div>
+<div class="q" data-answer="the" data-explain="Use the when referring to a specific night already identified by the context."><div class="prompt">8. They talked about ______ night of the incident.</div><div class="opts"><button class="opt">a</button><button class="opt">the</button><button class="opt">those</button><button class="opt">one</button></div></div>
+</div>
+</section>
+
+<section class="section" id="summary">
+<div class="card">
+<h2>Your results</h2>
+<p class="intro">Your checked answers and progress in each section will appear here.</p>
+<div id="results"></div>
+<div class="actions"><button class="btn" onclick="showAllResults()">Check all exercises</button><button class="btn secondary" onclick="resetAll()">Start again</button></div>
+<div class="result" id="total"></div>
+</div>
+<div class="card">
+<h3>Key points to review before the test</h3>
+<ul>
+<li>Crime words: burglar, shoplifter, arsonist, kidnapper, vandal; theft vs robbery.</li>
+<li>Phrasal verbs: come up with, find out, come across, look for, turn up.</li>
+<li>Past Simple: did/didn’t + infinitive; irregular verbs.</li>
+<li>Past Continuous + Past Simple: a longer background action and a shorter event.</li>
+<li>used to: affirmative, negative and question forms.</li>
+<li>The pronunciation of -ed: /t/, /d/, /ɪd/.</li>
+<li>Collocations: break into, charge somebody with, come across.</li>
+</ul>
+</div>
+</section>
+</main>
+<script>
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===t));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===t.dataset.tab));if(t.dataset.tab==='summary')showAllResults()}));
+document.querySelectorAll('.q').forEach(q=>{
+ const opts=q.querySelectorAll('.opt');
+ opts.forEach(b=>b.addEventListener('click',()=>{opts.forEach(x=>x.classList.remove('selected'));b.classList.add('selected');q.dataset.user=b.textContent.trim();}));
+ const inp=q.querySelector('input'); if(inp) inp.addEventListener('input',()=>q.dataset.user=inp.value);
+});
+function norm(s){return (s||'').toLowerCase().trim().replace(/[’']/g,"'").replace(/\s+/g,' ').replace(/[.!?]$/,'')}
+function checkQ(q){
+ const expected=q.dataset.answer.split('|').map(norm);
+ let actual=q.dataset.user;
+ if(actual===undefined){const b=q.querySelector('.opt.selected');if(b)actual=b.textContent.trim();else {const i=q.querySelector('input');if(i)actual=i.value;}}
+ let ok=false;
+ if(expected.length>1){let parts=norm(actual).split(/[;,]/).map(x=>x.trim());if(parts.length===1)parts=norm(actual).split(/\s{2,}/).map(x=>x.trim());ok=expected.every((x,i)=>parts[i]===x);}
+ else ok=expected.includes(norm(actual));
+ let fb=q.querySelector('.feedback');if(!fb){fb=document.createElement('div');fb.className='feedback';q.appendChild(fb)}
+ fb.className='feedback show '+(ok?'good':'bad');fb.textContent=(ok?'✓ Correct. ':'✗ Not quite. ')+q.dataset.explain;
+ q.dataset.checked=ok?'1':'0';
+ q.querySelectorAll('.opt').forEach(b=>{b.classList.remove('correct','wrong');if(norm(b.textContent)===expected[0])b.classList.add('correct');else if(b.classList.contains('selected')&&!ok)b.classList.add('wrong')});
+ return ok;
+}
+function scoreCard(card){const qs=[...card.querySelectorAll('.q')];return {name:card.querySelector('h2').textContent,correct:qs.filter(q=>checkQ(q)).length,total:qs.length}}
+function showAllResults(){
+ const cards=[...document.querySelectorAll('.card[data-exercise]')];let all=0,max=0;let html='';
+ cards.forEach(c=>{const r=scoreCard(c);all+=r.correct;max+=r.total;html+=`<p><b>${r.name}</b> — ${r.correct}/${r.total}</p>`});
+ document.getElementById('results').innerHTML=html;
+ document.getElementById('total').textContent=`Total: ${all} out of ${max} (${Math.round(all/max*100)}%)`;
+ document.getElementById('progress').style.width=(all/max*100)+'%';
+}
+function resetAll(){
+ document.querySelectorAll('.q').forEach(q=>{delete q.dataset.user;delete q.dataset.checked;q.querySelectorAll('.opt').forEach(b=>b.classList.remove('selected','correct','wrong'));const i=q.querySelector('input');if(i)i.value='';const f=q.querySelector('.feedback');if(f)f.remove()});
+ document.getElementById('results').innerHTML='';document.getElementById('total').textContent='';document.getElementById('progress').style.width='0%';
+}
+document.querySelectorAll('.section:not(#summary) .card').forEach(card=>{const b=document.createElement('button');b.className='btn';b.textContent='Check this section';b.addEventListener('click',()=>{const r=scoreCard(card);let out=card.querySelector('.blockscore');if(!out){out=document.createElement('span');out.className='score blockscore';card.querySelector('.actions')?.append(out);if(!card.querySelector('.actions')){const a=document.createElement('div');a.className='actions';a.append(out);card.append(a)}}out.textContent=`${r.correct}/${r.total}`;showAllResults()});const a=document.createElement('div');a.className='actions';a.append(b);card.append(a)});
+</script>
+</body></html>
